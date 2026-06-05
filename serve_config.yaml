@@ -1,0 +1,39 @@
+proxy_location: EveryNode
+
+http_options:
+  host: 0.0.0.0
+  port: 8000
+
+applications:
+  - name: ocr_pipeline
+    route_prefix: /ocr
+    import_path: app:app
+    deployments:
+      - name: TesseractOCR
+        num_replicas: 1
+        ray_actor_options:
+          num_cpus: 1.0
+      - name: PaddleOCRModel
+        num_replicas: 1
+        ray_actor_options:
+          num_cpus: 1.0
+      - name: EasyOCRModel
+        num_replicas: 1
+        ray_actor_options:
+          num_cpus: 1.0
+      - name: DocTRModel
+        num_replicas: 1
+        ray_actor_options:
+          num_cpus: 1.0
+      - name: DocTRONNXModel
+        num_replicas: 1
+        ray_actor_options:
+          num_cpus: 1.0
+      - name: DotsOCRModel
+        num_replicas: 1
+        ray_actor_options:
+          num_cpus: 1.0
+      - name: OCRGateway
+        num_replicas: 1
+        ray_actor_options:
+          num_cpus: 1.0

@@ -14,7 +14,7 @@ dependencies = [
     "easyocr>=1.7",
     "python-doctr[torch]>=0.10",
     # dots.ocr dependencies (HuggingFace Transformers + VLM)
-    "transformers>=4.45",
+    "transformers>=4.45,<5.0.0",
     "accelerate>=0.34",
     "qwen-vl-utils>=0.0.8",
     # Image & PDF processing
@@ -32,6 +32,8 @@ dependencies = [
     # ONNX Inference Engine
     "onnxruntime>=1.18",
     "onnxtr>=0.7.1",
+    # VLM support
+    "einops>=0.7.0",
 ]
 
 [tool.uv]
