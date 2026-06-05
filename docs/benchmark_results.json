@@ -1,0 +1,47 @@
+[
+  {
+    "model": "tesseract",
+    "backend": "tesseract-cpp",
+    "warmup_ms": 149.7,
+    "mean_ms": 116.5,
+    "min_ms": 114.3,
+    "max_ms": 117.6,
+    "words": 17
+  },
+  {
+    "model": "paddleocr",
+    "backend": "paddlepaddle",
+    "warmup_ms": 754.4,
+    "mean_ms": 744.5,
+    "min_ms": 742.1,
+    "max_ms": 745.8,
+    "words": 6
+  },
+  {
+    "model": "easyocr",
+    "backend": "pytorch",
+    "warmup_ms": 1206.5,
+    "mean_ms": 620.5,
+    "min_ms": 609.2,
+    "max_ms": 639.0,
+    "words": 6
+  },
+  {
+    "model": "doctr",
+    "backend": "pytorch-huggingface",
+    "warmup_ms": 1564.8,
+    "mean_ms": 1279.2,
+    "min_ms": 1255.0,
+    "max_ms": 1319.3,
+    "words": 17
+  },
+  {
+    "model": "doctr_onnx",
+    "backend": "onnxruntime",
+    "warmup_ms": 429.6,
+    "mean_ms": 300.0,
+    "min_ms": 292.7,
+    "max_ms": 314.0,
+    "words": 17
+  }
+]
